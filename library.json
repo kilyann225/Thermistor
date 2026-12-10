@@ -1,0 +1,23 @@
+{
+  "name": "Thermistor",
+  "version": "1.0.0",
+  "description": "Measure temperature with an NTC thermistor in a voltage divider, using the Beta parameter equation. Returns Kelvin, Celsius or Fahrenheit.",
+  "keywords": "thermistor, ntc, temperature, sensor, beta",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kilyann225/Thermistor.git"
+  },
+  "authors": [
+    {
+      "name": "kilyann bosson",
+      "maintainer": true
+    }
+  ],
+  "license": "MIT",
+  "frameworks": "arduino",
+  "platforms": "*",
+  "headers": "Thermistor.h",
+  "examples": [
+    "examples/*/*.cpp"
+  ]
+}
